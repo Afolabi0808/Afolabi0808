@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Kofoworola (Jimoh) Afolabi 👋
 
-<!--
-**Afolabi0808/Afolabi0808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am **Web Development intern**, building practical digital skills and documenting my progress through real-world projects on GitHub.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 What I Do
+-  Software Development 
+- Web Development Trainee (Frontend & Backend Foundations)  
+- GitHub Version Control & Project Documentation  
+
+---
+
+## 🚀 Featured Projects
+
+### 🏥 Healthcare Portal (GitHub Pages)
+A healthcare-themed portal project built and deployed using HTML and GitHub Pages.  
+🔗 Repository: https://github.com/Afolabi0808/Afolabi0808.github.io
+
+### 🌐 Portfolio Website
+A personal portfolio website showcasing my projects and web development journey.  
+🔗 Repository: https://github.com/Afolabi0808/kofoworola-afolabi-portfolio
+
+### 🐍 Python Web Application
+A Python-based web project demonstrating backend fundamentals, templates, and static file structure.  
+🔗 Repository: https://github.com/Afolabi0808/mywebsite
+
+---
+
+## 📌 Currently Learning
+- HTML, CSS, JavaScript, React, Node.js, Sqlite  
+- Python Web Development  
+- Git & GitHub Workflow  
+- Building responsive and user-friendly web applications  
+
+---
+
+## 🤝 Let's Connect
+- LinkedIn: (linkedin.com/in/kofoworola-afolabi-7b40811b8)
+- GitHub: https://github.com/Afolabi0808
