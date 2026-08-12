@@ -1,6 +1,6 @@
 # Hi, I'm Kofoworola (Jimoh) Afolabi 👋
 
-I am **Web Development intern**, building practical digital skills and documenting my progress through real-world projects on GitHub.
+I am **Web Developer**, building practical digital skills and documenting my progress through real-world projects on GitHub.
 
 ---
 
