@@ -2,7 +2,7 @@
 
 Software Developer building web and cross-platform mobile applications.
 
-Based in Lagos, Nigeria. Open to paid remote and relocation opportunities across EMEA.
+Based in Lagos, Nigeria. Open to paid remote and relocation opportunities.
 
 ## Technical Focus
 
