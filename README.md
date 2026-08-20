@@ -88,7 +88,7 @@ I am interested in paid opportunities including:
 - Web Developer
 - Junior Full-Stack Developer
 
-Open to remote opportunities across EMEA and international roles offering relocation or visa sponsorship.
+Open to remote opportunities and international roles offering relocation or visa sponsorship.
 
 ## Connect
 
