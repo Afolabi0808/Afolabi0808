@@ -18,9 +18,7 @@ Based in Lagos, Nigeria. Open to paid remote and relocation opportunities.
 
 ## Featured Projects
 
-### Forever Affirmed
-
-Privacy-first, offline-capable React Native mobile application for reading, listening to and scheduling multilingual declarations.
+### Forever Affirmed - Privacy-first, offline-capable React Native mobile application for reading, listening to and scheduling multilingual declarations.
 
 Key engineering features include SQLite persistence, timezone-aware scheduling, local notifications, state management, content validation and automated testing.
 
@@ -29,9 +27,7 @@ Key engineering features include SQLite persistence, timezone-aware scheduling, 
 [View Forever Affirmed](https://github.com/Afolabi0808/Forever-Affirmed)
 
 
-### SportsFinder
-
-Sports-event discovery application that discovers and catalogues sporting events worldwide using external data providers.
+### SportsFinder - Sports-event discovery application that discovers and catalogues sporting events worldwide using external data providers.
 
 The application performs scheduled discovery every five hours, maintains persistent catalogue data, handles provider limitations and uses venue and timezone verification to determine featured-event eligibility.
 
@@ -40,9 +36,7 @@ The application performs scheduled discovery every five hours, maintains persist
 [View SportsFinder](https://github.com/Afolabi0808/SportFinder)
 
 
-### AeroFinance
-
-Responsive aviation and financial intelligence application built for web and Android.
+### AeroFinance - Responsive aviation and financial intelligence application built for web and Android.
 
 The project combines aviation and financial information in a responsive Next.js interface and uses Capacitor for Android packaging and physical-device deployment.
 
@@ -51,9 +45,7 @@ The project combines aviation and financial information in a responsive Next.js 
 [View AeroFinance](https://github.com/Afolabi0808/AeroFinance)
 
 
-### The Cure
-
-Flutter mobile wellness application designed around daily reflection, personal tracking and wellbeing routines.
+### The Cure - Flutter mobile wellness application designed around daily reflection, personal tracking and wellbeing routines.
 
 Features include wellness check-ins, goals and streaks, local persistence, scheduled notifications and Android support.
 
